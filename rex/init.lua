@@ -1,0 +1,9 @@
+-- Rex configuration, read by the Rex server.
+-- ~/.config/rex symlinks to this directory.
+--
+--   rex.bind(key, action, args)  bind a key, e.g. rex.bind("cmd+d", "pane.split", { direction = "right" })
+--   rex.unbind(key)              take a key away
+--   rex.set(key, value)          settings (today only resume rules, e.g. "resume.trust.codex")
+--
+-- Validate with `rex config check` and apply with `rex config reload`.
+-- Appearance, font and interface settings live in the macOS app; see bootstrap.sh.
