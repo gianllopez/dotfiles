@@ -122,7 +122,6 @@ new_windows_num_columns = 76
 open_windows_at_custom_size = false
 override_opacity = 100
 override_blur = 1
-zoom_level = 90
 
 [appearance.vertical_tabs]
 compact_subtitle = "working_directory"
@@ -153,8 +152,7 @@ enforce_minimum_contrast = "never"
 ligature_rendering_enabled = true
 notebook_font_size = 32.0
 font_size = 24.0
-font_name = "JetBrainsMono Nerd Font Mono"
-ai_font_name = "JetBrainsMono Nerd Font Mono"
+font_name = "OpenMono Nerd"
 match_ai_font = true
 match_notebook_to_monospace_font_size = true
 
